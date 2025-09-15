@@ -1,0 +1,78 @@
+body{
+    background-image:url(./Imagens/Background.png) ;
+}
+h1{
+    text-align: center;
+    font-family:king ; 
+    font-size: 35px;
+    color: aliceblue;
+}
+h2{
+    color:aliceblue ;
+    font-size: 27px;
+    font-family:king3 ;
+}
+h3{
+    color: aliceblue;
+    font-size: 22px;
+    font-family:king3 ;
+}
+p{
+    font-size: 16px;
+}
+img{
+    width: 570px;
+    height: 400px;
+    border-radius: 10px;
+}
+#select{
+    text-align: center;
+    background-color: #5d070c;
+    font-size: 27px;
+}
+a{
+    display: inline;
+    margin: 15px ;
+    color: #ffffff;
+    text-decoration: none;
+}
+      
+a:hover {
+    color: #722F37;
+}
+#bio{
+    text-align: center;
+    background-color: #5d070c;
+    color: white;
+    border-radius: 10px;
+}
+#marcos{
+    text-align: center;
+    background-color: #5d070c;
+    color: white;
+    border-radius: 10px;
+}
+#frases{
+    text-align: center;
+    background-color: #5d070c;
+    color: white;
+    border-radius: 10px;
+}
+#curiosidades{
+    text-align: center;
+    background-color: #5d070c;
+    color: white;
+    border-radius: 10px;
+}
+@font-face {
+    font-family:king ;
+    src: url(./Fontes/Archking\ Free\ Trial.otf);
+}
+@font-face {
+    font-family:king2 ;
+    src: url(./Fontes/KingArthur.ttf);
+}
+@font-face {
+    font-family:king3 ;
+    src: url(./Fontes/Kingdom\ Ink.otf);
+}
